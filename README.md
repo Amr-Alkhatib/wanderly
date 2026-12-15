@@ -4,6 +4,8 @@
 
 **Live demo:** https://wanderly.pythonanywhere.com
 
+By **[Amr Alkhatib](https://amralkhatib.de)**, Information Engineering student at TUM Heilbronn. More projects at [amralkhatib.de](https://amralkhatib.de).
+
 TUM Project Work (IN8028) · Python · Django · PostgreSQL / SQLite · Supabase Auth · Gemini · Docker
 
 ---
